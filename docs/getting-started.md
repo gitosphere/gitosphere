@@ -141,6 +141,35 @@ gsp issue list
 The Issue is stored as a record in your own PDS. Outside the clone, add
 `--repo OWNER/NAME`.
 
+## Invite others
+
+Once you have confirmed an email address, you can invite other people: up to two
+invitations a month.
+
+```sh
+gsp notify email set ADDRESS
+gsp notify email verify CODE
+gsp invite create
+```
+
+`gsp notify email set` mails a six-digit code to the address; confirm it with
+`gsp notify email verify` (or during sign-in, as in step 1). Then
+`gsp invite create` prints a new invitation code, once. Gitosphere does not send
+the code to anyone: give it to the person you are inviting yourself. Each code
+can be redeemed once and lasts 30 days.
+
+Check how many invitations you have left this month, and when the next month
+starts, with:
+
+```sh
+gsp invite status
+```
+
+Months start at 00:00 Japan time (UTC+9) on the first day, and unused
+invitations do not carry over. `gsp invite list` shows the invitations you have
+issued, without their codes. A code you lose still counts toward the month, so
+keep it until you have given it to the person you are inviting.
+
 ## Next steps
 
 - [Move an existing Git repository](migrating-a-repository.md) to Gitosphere.
@@ -158,6 +187,10 @@ The Issue is stored as a record in your own PDS. Outside the clone, add
   printed, as in step 2.
 - `RateLimitExceeded` or `QuotaExceeded`: see
   [Your data and beta limits](data-and-limits.md#limits).
+- `EmailVerificationRequired`: confirm an email address with
+  `gsp notify email set` before issuing invitations.
+- `InviteLimitReached`: you have issued every invitation allowed this month.
+  `gsp invite status` shows when the next month starts.
 - When asking for help, include the exact error output. For commands run with
   `--json`, include the JSON error. Never include invitation codes, session
   data, or tokens.
