@@ -5,7 +5,8 @@ Git push, and Issue.
 
 ## 0. Install gsp
 
-Install `gsp` with Homebrew on a Mac with Apple Silicon:
+Install `gsp` with Homebrew on a Mac with Apple Silicon running macOS 27 or
+later:
 
 ```sh
 brew install --cask gitosphere/tap/gsp

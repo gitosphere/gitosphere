@@ -47,7 +47,8 @@ installation, upgrades, shell completion, and the full command reference.
 
 ## Requirements
 
-- A Mac with Apple Silicon. `gsp` is currently released for macOS on arm64 only.
+- A Mac with Apple Silicon running macOS 27 or later. `gsp` is currently
+  released for macOS on arm64 only.
 - An AT Protocol account on a PDS that supports Atproto Spaces, such as
   `bsky.social`.
 - An invitation code.

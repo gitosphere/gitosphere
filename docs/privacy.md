@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: December 19, 2026
+Last updated: December 24, 2026
 
 This policy describes how Noriaki Watanabe, an individual in Japan ("we",
 "us", or "our"), handles personal information in Gitosphere ("the Service").
@@ -27,13 +27,14 @@ copies. See [Concepts](concepts.md#where-your-data-lives) for details.
 | --- | --- |
 | Your DID and handle | To identify you and decide what you can access |
 | Git repositories you push, and Issues, pull requests, and comments | To provide the Service |
-| Email address, if you register one | To send notifications you turned on, and notices about the Service |
+| Email address, if you register one | To send notifications you turned on, and notices about the Service, and to let you invite others |
 | Webhook URL, if you register one | To send notifications you turned on |
 | Messages you send to contact@gitosphere.dev | To reply to you |
 | Audit log: who did what, when, and whether it was allowed | Security, abuse prevention, and troubleshooting |
 | Server logs, which may include your DID and IP address | Operating, securing, and troubleshooting the Service |
-| IP addresses and request counts, kept in memory | Rate limiting |
-| Invitations you redeem | Managing access during the invitation-only beta |
+| Your IP address while a request is being handled, and request counts stored under a hash of your IP address or DID | Rate limiting |
+| How many Issues, pull requests, comments, and reviews you create in a day | Enforcing the daily limit |
+| Invitations you issue or redeem, and who invited you | Managing access during the invitation-only beta |
 
 We do not use advertising, tracking cookies, or third-party analytics, and we
 do not sell your personal information.
@@ -77,6 +78,7 @@ the rights and safety of users or the Service.
 | Notifications | 90 days after you read them; 1 year if unread |
 | Records of notification delivery | 30 days |
 | Server logs | 90 days |
+| Request counts for rate limiting | Deleted once they are more than one day old, the next time a new count is started |
 | Email address and webhook URL | Until you remove them |
 | Backups | Daily snapshots: 7 days. Copies taken before each update of the Service: until newer copies replace them (we keep the most recent few) |
 
