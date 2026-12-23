@@ -67,10 +67,14 @@ request duration, and the size of pushes. It can also limit the number of
 repositories, storage, and push size per account, Organization, or repository.
 The values may change during the beta.
 
+One account can create up to 100 Issues, pull requests, comments, and reviews in
+total per day. Edits and state changes do not count. The count resets at 00:00
+Japan time (15:00 UTC).
+
 | Error | Meaning | What to do |
 | --- | --- | --- |
 | `RateLimitExceeded` (HTTP 429) | Too many requests at once, or a paused operation | Wait for the `Retry-After` time and try again |
-| `QuotaExceeded` (exit code 5) | A repository, storage, or push limit was reached | Retrying does not help. Reduce usage, or ask for a higher limit |
+| `QuotaExceeded` (exit code 5) | A repository, storage, push, or daily creation limit was reached | For the daily limit, wait until 00:00 Japan time (15:00 UTC). Otherwise reduce usage. You can also ask for a higher limit |
 | Git push rejected with `QuotaExceeded` or a pack size error | The push is too large | Push in smaller parts |
 
 To see your usage and the limits that apply to you:
